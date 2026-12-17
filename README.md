@@ -2,17 +2,29 @@
 
 روابط تحميل مباشرة ودائمة لتطبيقات أندرويد، دون تاريخ انتهاء.
 
+## الإصدار 2.0 — الأحدث
+
+صفحة الإصدار: https://github.com/haidar7900/haidar-apps/releases/tag/v2.0
+
 ## شنو معناها؟
 
 لعبة كلمات عراقية: معاني كلمات، إكمال أمثال، ترتيب حروف، تحدي يومي، دون إنترنت أو إعلانات.
 
-[⬇ تحميل «شنو معناها؟» (iraqwords.apk)](https://github.com/haidar7900/haidar-apps/releases/download/v1.0/iraqwords.apk)
+**الجديد في الإصدار 2.0:** صارت اللعبة 2000 مرحلة لكل نمط من الأنماط الثلاثة (6000 مرحلة بالمجموع)، مع أصوات وخريطة مراحل ونجوم وواجهة محدّثة.
+
+[⬇ تحميل «شنو معناها؟» الإصدار 2.0 (iraqwords.apk)](https://github.com/haidar7900/haidar-apps/releases/download/v2.0/iraqwords.apk)
 
 ## دراستي
 
 منظم دراسة: جدول، مهام، امتحانات، مؤقت تركيز، حساب معدل، دون إنترنت أو إعلانات.
 
-[⬇ تحميل «دراستي» (darasti.apk)](https://github.com/haidar7900/haidar-apps/releases/download/v1.0/darasti.apk)
+**الجديد في الإصدار 2.0:** أُضيفت مواد وامتحانات بخطة مذاكرة، ومهام متقدمة، وملاحظات، وبطاقات مراجعة، وحضور، وأهداف، وتقويم، وبحث، ووضع ليلي، ومعدل تراكمي.
+
+[⬇ تحميل «دراستي» الإصدار 2.0 (darasti.apk)](https://github.com/haidar7900/haidar-apps/releases/download/v2.0/darasti.apk)
+
+## الإصدارات السابقة
+
+يبقى الإصدار v1.0 متاحاً في صفحة الإصدارات: https://github.com/haidar7900/haidar-apps/releases
 
 ## الدعم
 
