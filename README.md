@@ -2,6 +2,24 @@
 
 روابط تحميل مباشرة ودائمة لتطبيقات أندرويد، دون تاريخ انتهاء.
 
+## Latest — Iraq Words 4.9 and Darasti 4.8
+
+### Iraq Words 4.9
+
+[Download Iraq Words 4.9 (iraqwords-v4.9.apk)](https://github.com/haidar7900/haidar-apps/releases/download/iraqwords-v4.9/iraqwords-v4.9.apk)
+
+Release page: https://github.com/haidar7900/haidar-apps/releases/tag/iraqwords-v4.9
+
+SHA-256: 3cf471776758c6cb45936fbbdb305ebcfaf5899313673801ca112fb5d045dcbb
+
+### Darasti 4.8
+
+[Download Darasti 4.8 (darasti-v4.8.apk)](https://github.com/haidar7900/haidar-apps/releases/download/darasti-v4.8/darasti-v4.8.apk)
+
+Release page: https://github.com/haidar7900/haidar-apps/releases/tag/darasti-v4.8
+
+SHA-256: 99a37778f5fc8cee885837ba09e5c78376981db50abf629888c48444f6e6b8a6
+
 ## الأحدث — شنو معناها؟ 3.6 ودراستي 4.0
 
 ### شنو معناها؟ 3.6
